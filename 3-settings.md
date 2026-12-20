@@ -22,9 +22,9 @@
 - The key shortcut guide (`Kuerzel`) can't be reached from any menu on `main` either. I left it alone.
 - The package name, key service and first-time setup are unchanged. The website text and its settings screenshots are updated.
 
-**Tested in the emulator** (Android 8.1, 320 × 240): update over the current version with saved brightness and warmth, brightness scale, set times, colour preview with Back, signal colours, app list, and an SMS backup written to Download. Home screen and settings PRs also merge and build together.
+**Tested in the emulator** (Android 8.1, 320 × 240): update over the current version with saved brightness and warmth, brightness scale, set times, colour preview with Back, signal colours, the switches on the Calls page, app list, and an SMS backup written to Download. Home screen and settings PRs also merge and build together.
 
-**Not tested:** the Calls page (it builds, but I haven't looked at it), real calls, and the ear sensor.
+**Not tested:** real calls and the ear sensor.
 
 **Suggested changelog line:** Changed: Settings regrouped; brightness and warmth in ten steps; day and night also by set times.
 
